@@ -5,7 +5,7 @@ on:
 # conditions 
   push:
     # details of conditon
-    Branches: [main]
+    branches: [main]
   
 
 # These are jobs inside the workflows
@@ -16,9 +16,9 @@ jobs:
     # every actions needs runner
     runs-on: ubuntu latest
    # sare kaam
-   steps:
+    steps:
      - name: say hello to user
-     - run: echo"hello dosto"
+       run: echo'hello dosto'
 
      - name: say hello to username
-     - run: echo "Hello Dosto"
+       run: echo 'Hello Dosto'
